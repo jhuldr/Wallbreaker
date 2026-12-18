@@ -5,12 +5,6 @@
 <br><sub>Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding</sub>
 </h1>
 
-<!-- <p align="center">
-  <!-- <strong> [ICLR 2027 Accepted] </strong> -->
-  <!-- <br> -->
-  <!-- <strong>Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding</strong>
-</p> -->
-
 
 <p align="center">
   <a href="https://openreview.net/pdf?id=6kMvoKMrX3">OpenReview Link</a>
@@ -74,15 +68,13 @@ Wallbreaker/
 
 The main entry point for hierarchy-aware training, testing, and evaluation is `src/hierarchy_pipeline_roi.py`. The hierarchy preference estimation and decoder training logic is implemented in `src/train_hierarchy_preference_decoder.py`.
 
-The two shell scripts provide convenient launchers for the corresponding training stages.
-
 ## Installation
 
-Create and activate a conda environment named `fmri`, then install the dependencies:
+Create and activate a conda environment named `wallbreaker`, then install the dependencies:
 
 ```bash
-conda create -n fmri python=3.10 -y
-conda activate fmri
+conda create -n wallbreaker python=3.10 -y
+conda activate wallbreaker
 pip install -r requirements.txt
 ```
 
@@ -155,7 +147,7 @@ Run the following command to launch hierarchy preference estimation:
 bash run_hierarchy_preference_estimation.sh
 ```
 
-Both scripts activate the `fmri` conda environment and execute their corresponding Python entry points with the configured training arguments.
+Both scripts activate the `wallbreaker` conda environment and execute their corresponding Python entry points with the configured training arguments.
 
 ## Testing
 
@@ -210,16 +202,16 @@ The main public entry points are:
 - `run_hierarchy_degradation.sh`: launcher for multi-subject hierarchy degradation training.
 - `run_hierarchy_preference_estimation.sh`: launcher for hierarchy preference estimation training.
 
-## Reproducing Experiments
+<!-- ## Reproducing Experiments
 
 A typical workflow for reproducing the experiments is:
 
-1. Set up the `fmri` environment and install the required dependencies.
+1. Set up the `wallbreaker` environment and install the required dependencies.
 2. Download and prepare the NSD voxel data and corresponding imagery.
 3. Update the local data paths in the launch scripts and configuration files.
 4. Run hierarchy degradation training using `run_hierarchy_degradation.sh`.
 5. Run hierarchy preference estimation using `run_hierarchy_preference_estimation.sh`.
-6. Run testing and evaluation using `hierarchy_pipeline_roi.py`.
+6. Run testing and evaluation using `hierarchy_pipeline_roi.py`. -->
 
 
 ## Citation

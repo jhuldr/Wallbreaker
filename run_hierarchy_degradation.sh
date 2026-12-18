@@ -2,7 +2,7 @@
 set -euo pipefail
 
 source "$(conda info --base)/etc/profile.d/conda.sh"
-conda activate fmri
+conda activate wallbreaker
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "${SCRIPT_DIR}"
