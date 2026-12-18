@@ -31,13 +31,16 @@ Johns Hopkins University
 Contact: {jwang674, pliu53}@jh.edu
 </p>
 
-
+This repository contains the official implementation of our **ICLR 2027** paper **Wallbreaker**. Wallbreaker is a cortical hierarchy-driven neural decoding framework that investigates how hierarchical cortical representations can improve the reconstruction of visual information from brain activity.
 
 <p align="center">
 <img src="assets/wallbreaker.png" width="760" alt="overview">
+<br>
+  <em>
+  <strong>Fig. 1. Hierarchical variability in neural representations.</strong> (a) Distribution-level hierarchy shift. Vision and imagery rely on different brain processing mechanisms; vision is primarily bottom-up, while imagery is more top-down. This induces systematic distribution shifts in fMRI representations across early, mid-level, and high-level visual cortex. (b) Stimulus-level hierarchy preference. Neural responses show stimulus-dependent sensitivity across hierarchy levels, reflecting varying reliance on structural versus semantic representations.
+  </em>
 </p>
 
-This is the official code release for **Wallbreaker**, accepted to **ICLR 2027**. Wallbreaker is a cortical hierarchy-driven neural decoding framework that investigates how hierarchical cortical representations can improve the reconstruction of visual information from brain activity.
 
 The framework organizes neural decoding around two key components:
 
