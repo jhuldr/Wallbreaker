@@ -2,14 +2,14 @@
 
 <h1 align="center">
 <img src="assets/icon.png" width="36" alt="PDF logo" style="vertical-align: middle;"> [ICLR 2027 Accepted] Wallbreaker
-<br><sub>A Physics-Informed Cerebral Hemodynamics Digital Twin for Brain Perfusion</sub>
+<br><sub>Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding</sub>
 </h1>
 
 <!-- <p align="center">
   <!-- <strong> [ICLR 2027 Accepted] </strong> -->
   <!-- <br> -->
-  <strong>Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding</strong>
-</p> -->
+  <!-- <strong>Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding</strong>
+</p> --> -->
 
 
 <p align="center">
