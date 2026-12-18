@@ -8,9 +8,9 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "${SCRIPT_DIR}"
 
 DATA_PATH="${DATA_PATH:-data/mindeyev2}"
-IMAGERY_DATA_PATH="${IMAGERY_DATA_PATH:-data/umn-imagery}"
+IMAGERY_DATA_PATH="${IMAGERY_DATA_PATH:-data/nsd-imagery}"
 CACHE_DIR="${CACHE_DIR:-cache}"
-NSD_ROOT="${NSD_ROOT:-data/umn-imagery/nsddata}"
+NSD_ROOT="${NSD_ROOT:-data/nsd}"
 SUBJECTS=(${SUBJECTS:-2 5 7})
 GPU=1
 

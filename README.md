@@ -87,7 +87,7 @@ The main experiments use the **Natural Scenes Dataset (NSD)**.
 Prepare the local data paths expected by the launch scripts:
 
 ```text
-/path/to/mindeyev2
+/path/to/nsd
 /path/to/nsd-imagery
 ```
 
@@ -96,10 +96,10 @@ The corresponding data include:
 - **NSD / voxel data**: neural responses and associated subject data.
 - **NSD imagery**: visual stimuli corresponding to the neural recordings.
 
-An optional NSD root override can be configured as:
+<!-- An optional NSD root override can be configured as:
 
 ```text
-/path/to/nsd-imagery/nsddata
+/path/to/nsd-imagery/nsddata -->
 ```
 
 ## Checkpoints
