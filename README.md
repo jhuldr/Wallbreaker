@@ -1,4 +1,4 @@
-# Wallbreaker
+<!-- # Wallbreaker -->
 
 <h1 align="center">
 <img src="assets/icon.png" width="36" alt="PDF logo" style="vertical-align: middle;"> [ICLR 2027 Accepted] Wallbreaker
