@@ -9,7 +9,7 @@
   <!-- <strong> [ICLR 2027 Accepted] </strong> -->
   <!-- <br> -->
   <!-- <strong>Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding</strong>
-</p> --> -->
+</p> -->
 
 
 <p align="center">
