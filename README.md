@@ -10,6 +10,28 @@
   <strong>Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding</strong>
 </p>
 
+
+<p align="center">
+  <a href="https://openreview.net/pdf?id=6kMvoKMrX3">OpenReview Link</a>
+</p>
+
+
+<p align="center">
+<b align="center">Jun Wang</b>, <b align="center">Xingzu Zhan</b> and <b align="center">Peirong Liu</b>
+</p>
+
+<p align="center">
+Department of Electrical and Computer Engineering,<br/>
+Data Science and AI Institute,<br/>
+Johns Hopkins University
+</p>
+
+<p align="center">
+Contact: {jwang674, pliu53}@jh.edu
+</p>
+
+
+
 <p align="center">
 <img src="assets/wallbreaker.png" width="760" alt="overview">
 </p>
@@ -194,6 +216,19 @@ A typical workflow for reproducing the experiments is:
 4. Run hierarchy degradation training using `run_hierarchy_degradation.sh`.
 5. Run hierarchy preference estimation using `run_hierarchy_preference_estimation.sh`.
 6. Run testing and evaluation using `hierarchy_pipeline_roi.py`.
+
+
+## Citation
+
+If you use this code, please cite our paper accepted to ICLR 2027:
+
+```bibtex
+@inproceedings{wang2027wallbreaker,
+  title={Wallbreaker: Breaking the Vision-Imagery Barrier through Cortical Hierarchy-Driven Neural Decoding},
+  author={Wang, Jun and Zhan, Xingzu and Liu, Peirong},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
+}
 
 ## License
 
